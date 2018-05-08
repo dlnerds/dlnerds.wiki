@@ -42,6 +42,7 @@
      
     * Finish up on Ants vs. Bees
     * Dogs vs. Cats
+      
       Discussion about schedulers & learning rates 
     
 [1]: https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb
