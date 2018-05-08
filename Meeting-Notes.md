@@ -16,7 +16,10 @@
   * Discussion about downloading and uploading jupyter notebooks and data on [Google Colaboratory][2].
     
     _There is [Google Colaboratory documentation][4] about uploading and accessing external data._
+    
+    The following code will mount google drive into your notebook
     ```python
+    # put the following in a jupyter notebook cell
     !apt-get install -y -qq software-properties-common python-software-properties module-init-tools
     !add-apt-repository -y ppa:alessandro-strada/ppa 2>&1 > /dev/null
     !apt-get update -qq 2>&1 > /dev/null
@@ -30,6 +33,7 @@
     vcode = getpass.getpass()
     !echo {vcode} | google-drive-ocamlfuse -headless -id={creds.client_id} -secret={creds.client_secret}
 
+    # this is in another juypter cell
     !mkdir -p drive
     !google-drive-ocamlfuse drive
     ```
