@@ -39,6 +39,10 @@
     !mkdir -p drive
     !google-drive-ocamlfuse drive
     ```
+     
+    * Finish up on Ants vs. Bees
+    * Dogs vs. Cats
+      Discussion about schedulers & learning rates 
     
 [1]: https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb
 [2]: https://colab.research.google.com/notebooks/welcome.ipynb#recent=true
