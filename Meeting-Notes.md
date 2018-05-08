@@ -1,5 +1,40 @@
 # Meeting 1: 2018-04-30
 
 * Meet and Greet
-* Go through [Lesson 1](https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb) on [Google Colaboratory](https://colab.research.google.com/notebooks/welcome.ipynb#recent=true).  
+* Go through [Lesson 1][1] on [Google Colaboratory][2].  
     _We got approximately half way through.  We stopped at the section titled: "Define the Training Model using the Trainer class"_
+
+# Meeting 2: 2018-05-07
+
+* Administrative Details:
+    * Discussion about possible alternative meeting locations
+    * Enroll members into the dlnerds organization
+* Continue on with [Lesson 1][1]
+  * Discussion about the need to restart the kernel for upgrading Pillow.  
+    
+    _A possible workaround is described on [Stackoverflow: "AttributeError: module 'PIL.Image' has no attribute 'register_extensions'"][3]_
+  * Discussion about downloading and uploading jupyter notebooks and data on [Google Colaboratory][2].
+    
+    _There is [Google Colaboratory documentation][4] about uploading and accessing external data._
+    ```python
+    !apt-get install -y -qq software-properties-common python-software-properties module-init-tools
+    !add-apt-repository -y ppa:alessandro-strada/ppa 2>&1 > /dev/null
+    !apt-get update -qq 2>&1 > /dev/null
+    !apt-get -y install -qq google-drive-ocamlfuse fuse
+    from google.colab import auth
+    auth.authenticate_user()
+    from oauth2client.client import GoogleCredentials
+    creds = GoogleCredentials.get_application_default() 
+    import getpass
+    !google-drive-ocamlfuse -headless -id={creds.client_id} -secret={creds.client_secret} < /dev/null 2>&1 | grep URL
+    vcode = getpass.getpass()
+    !echo {vcode} | google-drive-ocamlfuse -headless -id={creds.client_id} -secret={creds.client_secret}
+
+    !mkdir -p drive
+    !google-drive-ocamlfuse drive
+    ```
+    
+[1]: https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb
+[2]: https://colab.research.google.com/notebooks/welcome.ipynb#recent=true
+[3]: https://stackoverflow.com/questions/48547660/attributeerror-module-pil-image-has-no-attribute-register-extensions
+[4]: https://colab.research.google.com/notebook#fileId=/v2/external/notebooks/io.ipynb&scrollTo=jRQ5_yMcqJiV
