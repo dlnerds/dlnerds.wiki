@@ -1,0 +1,3 @@
+There used to be a neat extension called DownloadthemAll in Firefox - that extension doesn't work anymore in the latest version of Firefox.  
+I searched for a number of extensions on Chrome.  The one that reasonably works is the 'Download Images' extension.  saves all the images as a zip file.  https://chrome.google.com/webstore/detail/download-all-images/ifipmflagepipjokmbdecpmjbibjnakm?hl=en-US 
+First you click the extension button after scrolling down the Google images site so that the site can fetch around 300 images.  The extension will start counting from 1% to 99%.  Once it reaches 99%, click it again and it will download all the images in a zip into your default download folder. 
