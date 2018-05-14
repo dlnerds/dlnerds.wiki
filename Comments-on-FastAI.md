@@ -5,6 +5,7 @@ Just wanted to record this about the model that FastAI builds for Lesson 1 Dogs 
     (ap): AdaptiveAvgPool2d(output_size=(1, 1))
     (mp): AdaptiveMaxPool2d(output_size=(1, 1))
   )
+
   (9): Flatten()
   (10): BatchNorm1d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
   (11): Dropout(p=0.25)
