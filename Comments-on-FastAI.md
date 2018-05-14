@@ -7,13 +7,21 @@ Just wanted to record this about the model that FastAI builds for Lesson 1 Dogs 
   )
 
   (9): Flatten()
+
   (10): BatchNorm1d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+
   (11): Dropout(p=0.25)
+
   (12): Linear(in_features=1024, out_features=512, bias=True)
+
   (13): ReLU()
+
   (14): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+
   (15): Dropout(p=0.5)
+
   (16): Linear(in_features=512, out_features=2, bias=True)
+
   (17): LogSoftmax()
 )
 
