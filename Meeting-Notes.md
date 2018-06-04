@@ -44,8 +44,16 @@
     * Dogs vs. Cats
       
       Discussion about schedulers & learning rates 
+
+# Meeting 3: 2018-05-14
+
+# Meeting 4: 2018-06-04
+
+* David presented his edition of lesson 2 with his utility library `sconce`.  See [lesson_2_planet.ipynb][5]. 
     
 [1]: https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb
 [2]: https://colab.research.google.com/notebooks/welcome.ipynb#recent=true
 [3]: https://stackoverflow.com/questions/48547660/attributeerror-module-pil-image-has-no-attribute-register-extensions
 [4]: https://colab.research.google.com/notebook#fileId=/v2/external/notebooks/io.ipynb&scrollTo=jRQ5_yMcqJiV
+
+[5]: https://github.com/davidlmorton/fastai-course-sconce/blob/master/lesson_2_planet.ipynb
