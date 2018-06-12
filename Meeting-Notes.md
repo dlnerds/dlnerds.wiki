@@ -50,6 +50,11 @@
 # Meeting 4: 2018-06-04
 
 * David presented his edition of lesson 2 with his utility library `sconce`.  See [lesson_2_planet.ipynb][5]. 
+
+# Meeting 5: 2018-06-12
+* We went through David's planet dataset notebook.  Noted that the loss function used was binary cross entropy - not the MultiLabelSoftMarginLoss() in Pytorch.  Did not use the Dihedral transformation that FastAI uses.  Couldn't get the level of accuracy that FastAI got on this dataset.  submission to Kaggle gets to around 270th place among 1000 competitors.  Asked the other members to try out David's notebook with different changes to optimizer, transformation, learning rate scheduling to see if they can get better results.
+* Talked about the various optimizer functions like Adam, SGD, Adagrad etc.  Momentum just uses the exponentially weighted running average of the gradient instead of it's instantaneous value.  Adam is momentum, then dividing the learning rate by the "RMS" of the gradient.  I put quotes around it, because the "mean" part of the RMS is, again, the exponentially weighted running average.  The intuitive explanation is that the RMS is high when the gradients have a lot of variability over time, so dividing by that makes Adam take smaller steps when the gradient is fluctuating a lot, and big steps when the loss surface is very smooth.
+* We also talked about how Adam is wrongly implemented in terms of its decay rate in almost all of the DL libraries - Jeremy talks about that.  So you either use Adam with zero decay rate or just use SGD with momentum.  David mentioned that there is an open ticket at Pytorch to correct Adam but the ticket is still open.  The original Adam paper had a mistake in its formula and everybody implemented the original paper without questioning it.   You may get worser results using Adam with a decay rate.
     
 [1]: https://github.com/dlnerds/dlnerds/blob/master/Lesson1.ipynb
 [2]: https://colab.research.google.com/notebooks/welcome.ipynb#recent=true
